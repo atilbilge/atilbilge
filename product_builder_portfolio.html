@@ -181,123 +181,95 @@
                 </div>
             </div>
 
-            <!-- Potvrdio -->
+            <!-- Stanomer -->
             <div class="bg-surface rounded-3xl p-8 md:p-10 shadow-soft hover:shadow-soft-hover transition-all duration-300 border border-border mb-8">
                 <!-- Header (Logo, Title, Tags) -->
                 <div class="flex items-center flex-wrap gap-4 mb-6 pb-6 border-b border-border">
-                    <img src="potvrdio_logo.png" alt="Potvrdio Logo" class="w-14 h-14 rounded-2xl shadow-sm object-contain bg-white p-2 border border-border">
+                    <img src="stanomer_logo.png" alt="Stanomer Logo" class="w-14 h-14 rounded-2xl shadow-sm object-cover">
                     <div class="flex flex-col gap-1">
                         <div class="flex items-center flex-wrap gap-3">
-                            <h4 class="text-2xl font-bold">Potvrdio</h4>
-                            <span class="glass-badge px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">B2B SaaS</span>
-                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">Live</span>
-                            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold">WooCommerce</span>
-                            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold">Viber API</span>
-                            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold">Node.js &amp; PHP</span>
-                            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold">React</span>
+                            <h4 class="text-2xl font-bold">Stanomer</h4>
+                            <span class="glass-badge px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">SaaS</span>
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">Live on Web, iOS &amp; Android</span>
+                            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold">Flutter</span>
+                            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold">Supabase</span>
+                            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold">White-Label</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Content Columns -->
-                <div class="flex flex-col md:flex-row gap-8 items-start">
+                <div class="flex flex-col md:flex-row gap-8 items-center">
                     <div class="md:w-7/12">
-                        <p class="text-muted mb-6">
-                            A B2B micro-SaaS platform built for Balkan WooCommerce merchants to prevent Cash-on-Delivery (COD) return losses, verify shipping addresses, and recover abandoned carts via interactive Viber messaging with automated SMS fallback.
+                        <p class="text-muted mb-6 leading-relaxed">
+                            Property management SaaS for the Serbian rental market, built with Flutter and Supabase. Landlords, tenants and agencies track rent, bills and confirmations in one place. Agencies can run it as a white-label panel under their own brand, or refer their clients through a QR code.
                         </p>
 
-                        <!-- Architecture & Tradeoffs -->
+                        <!-- Discovery to Delivery -->
                         <div class="mb-8 border-t border-border pt-6">
-                            <h5 class="text-lg font-bold mb-4 flex items-center gap-2">
-                                <i class="fa-solid fa-microchip text-accent"></i> Architecture &amp; Tradeoffs
+                            <h5 class="text-xs font-bold text-accent uppercase tracking-wider mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-compass"></i> Discovery to delivery
                             </h5>
-
-                            <div class="space-y-4">
-                                <div>
-                                    <h6 class="text-xs font-bold text-accent uppercase tracking-wider mb-1">Multi-Surface System</h6>
-                                    <p class="text-sm text-muted leading-relaxed">
-                                        Architected and built a full monorepo end-to-end: a lightweight PHP WooCommerce plugin that intercepts COD orders (<code class="text-xs bg-gray-100 px-1.5 py-0.5 rounded text-primary">On Hold</code>), a Node.js/TypeScript central API managing message queues and webhook sync, a React merchant analytics dashboard, and a passwordless tokenized mobile web app for instant customer address edits.
-                                    </p>
-                                </div>
-
-                                <div>
-                                    <h6 class="text-xs font-bold text-accent uppercase tracking-wider mb-1">Unit Economics &amp; Channel Tradeoff</h6>
-                                    <p class="text-sm text-muted leading-relaxed">
-                                        Because local SMS carrier costs are roughly 10x higher than Viber, the routing engine prioritizes two-way Viber Business messages and triggers SMS strictly as a 5-minute delivery fallback. To remove adoption friction for SMEs, I designed a shared credit-pool model ($0 setup, pay-as-you-go credits + optional reserve plans) that aggregates merchant volume to unlock wholesale messaging margins while staying aligned with regional data privacy laws (ZZPL / GDPR).
-                                    </p>
-                                </div>
-                            </div>
+                            <p class="text-sm text-muted leading-relaxed">
+                                I run discovery meetings with agencies and turn their feedback into shipped features, such as agency approval for owner-uploaded bills, multiple bills per property and activity notes.
+                            </p>
                         </div>
 
-                        <!-- Action Buttons -->
+                        <!-- Action Button -->
                         <div class="flex flex-wrap gap-3 mt-6">
-                            <a href="https://potvrdio.online" target="_blank" class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-accentHover text-white font-medium py-2.5 px-4 rounded-xl transition-colors text-sm shadow-sm">
-                                <i class="fa-solid fa-globe text-sm"></i> Visit Website
+                            <a href="https://stanomer.online" target="_blank" class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-accentHover text-white font-medium py-2.5 px-4 rounded-xl transition-colors text-sm shadow-sm">
+                                <i class="fa-solid fa-globe text-sm"></i> View Application
                             </a>
                         </div>
                     </div>
 
-                    <!-- Visual & Ecosystem Summary -->
-                    <div class="md:w-5/12 flex flex-col gap-4 w-full">
-                        <div class="bg-white rounded-2xl overflow-hidden border border-border shadow-soft">
-                            <img 
-                                src="potvrdio_hero.jpg" 
-                                alt="Potvrdio WooCommerce COD Verification & Viber Flow" 
-                                class="w-full h-auto object-cover">
-                        </div>
-
-                        <div class="bg-background rounded-2xl p-5 border border-border">
-                            <h6 class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3">Monorepo Architecture</h6>
-                            <ul class="space-y-2.5 text-xs text-muted">
-                                <li class="flex items-start gap-2.5">
-                                    <i class="fa-solid fa-plug text-accent mt-0.5"></i>
-                                    <span><strong class="text-primary">WooCommerce Plugin (PHP):</strong> Order interception &amp; webhook status sync</span>
-                                </li>
-                                <li class="flex items-start gap-2.5">
-                                    <i class="fa-solid fa-server text-accent mt-0.5"></i>
-                                    <span><strong class="text-primary">Central API (Node.js / TS):</strong> Credit engine, Viber queue &amp; SMS fallback</span>
-                                </li>
-                                <li class="flex items-start gap-2.5">
-                                    <i class="fa-solid fa-chart-line text-accent mt-0.5"></i>
-                                    <span><strong class="text-primary">Merchant Dashboard (React):</strong> Balance, savings analytics &amp; settings</span>
-                                </li>
-                                <li class="flex items-start gap-2.5">
-                                    <i class="fa-solid fa-mobile-screen text-accent mt-0.5"></i>
-                                    <span><strong class="text-primary">Mobile Address App:</strong> Passwordless token URL for one-tap edits</span>
-                                </li>
-                            </ul>
+                    <!-- Screenshots -->
+                    <div class="md:w-5/12 w-full">
+                        <div class="grid grid-cols-3 gap-3">
+                            <div class="bg-gray-50 border border-gray-100 rounded-2xl overflow-hidden shadow-sm aspect-[9/19.5]">
+                                <img src="st1.jpg" alt="Stanomer Screenshot 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="bg-gray-50 border border-gray-100 rounded-2xl overflow-hidden shadow-sm aspect-[9/19.5]">
+                                <img src="st2.jpg" alt="Stanomer Screenshot 2" class="w-full h-full object-cover">
+                            </div>
+                            <div class="bg-gray-50 border border-gray-100 rounded-2xl overflow-hidden shadow-sm aspect-[9/19.5]">
+                                <img src="st3.jpg" alt="Stanomer Screenshot 3" class="w-full h-full object-cover">
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Stanomer -->
+                <!-- Potvrdio -->
                 <div class="bg-surface rounded-3xl p-8 shadow-soft hover:shadow-soft-hover transition-all duration-300 border border-border flex flex-col h-full">
                     <div class="flex items-center gap-4 mb-4">
-                        <img src="stanomer_logo.png" alt="Stanomer Logo" class="w-12 h-12 rounded-xl object-cover">
+                        <img src="potvrdio_logo.png" alt="Potvrdio Logo" class="w-12 h-12 rounded-xl object-contain bg-white p-1.5 border border-border shadow-sm">
                         <div>
-                            <h4 class="text-xl font-bold">Stanomer</h4>
-                            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-semibold">Live on Web, iOS & Android</span>
-                        </div>
-                    </div>
-                    <p class="text-muted text-sm mb-6 flex-grow">
-                        A privacy-first digital property management assistant localized for the Serbian rental market. Architected with a "local-first" storage logic rather than cloud-dependence to ensure maximum user privacy.
-                    </p>
-                    
-                    <div class="grid grid-cols-3 gap-3 mb-6">
-                        <div class="bg-gray-50 border border-gray-100 rounded-2xl overflow-hidden shadow-sm aspect-[9/19.5]">
-                            <img src="st1.jpg" alt="Stanomer Screenshot 1" class="w-full h-full object-cover">
-                        </div>
-                        <div class="bg-gray-50 border border-gray-100 rounded-2xl overflow-hidden shadow-sm aspect-[9/19.5]">
-                            <img src="st2.jpg" alt="Stanomer Screenshot 2" class="w-full h-full object-cover">
-                        </div>
-                        <div class="bg-gray-50 border border-gray-100 rounded-2xl overflow-hidden shadow-sm aspect-[9/19.5]">
-                            <img src="st3.jpg" alt="Stanomer Screenshot 3" class="w-full h-full object-cover">
+                            <h4 class="text-xl font-bold">Potvrdio</h4>
+                            <div class="flex items-center flex-wrap gap-2 mt-0.5">
+                                <span class="bg-amber-100 text-amber-800 px-2 py-0.5 rounded text-xs font-semibold">Closed beta</span>
+                                <span class="bg-gray-100 text-gray-600 px-2 py-0.5 rounded text-xs font-semibold">WooCommerce</span>
+                            </div>
                         </div>
                     </div>
 
-                    <a href="https://stanomer.online" target="_blank" class="inline-block text-center bg-gray-50 hover:bg-gray-100 text-primary font-medium py-2 px-4 rounded-xl transition-colors border border-gray-200 w-full">View Application <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i></a>
+                    <p class="text-muted text-sm mb-4 leading-relaxed">
+                        A WooCommerce tool for Balkan merchants who sell cash on delivery. Customers confirm or correct their address before the courier label is printed, aiming to reduce failed deliveries and return costs.
+                    </p>
+
+                    <div class="bg-background rounded-2xl p-4 border border-border mb-6 flex-grow">
+                        <h5 class="text-xs font-bold text-accent uppercase tracking-wider mb-1.5">Channel tradeoff</h5>
+                        <p class="text-xs text-muted leading-relaxed">
+                            Viber messages are much cheaper than SMS but carry fixed platform costs. I plan to validate demand with an SMS confirmation link first and add Viber once volume justifies it.
+                        </p>
+                    </div>
+
+                    <div class="bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-sm mb-6">
+                        <img src="potvrdio_hero.jpg" alt="Potvrdio WooCommerce COD Verification Flow" class="w-full h-auto object-cover">
+                    </div>
+
+                    <a href="https://potvrdio.online" target="_blank" class="inline-block text-center bg-gray-50 hover:bg-gray-100 text-primary font-medium py-2 px-4 rounded-xl transition-colors border border-gray-200 w-full">Visit Website <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i></a>
                 </div>
 
                 <!-- ABFlasCards -->
